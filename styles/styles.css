@@ -1,0 +1,275 @@
+@font-face {
+  font-family: "D-DIN";
+  src: url("../assets/fonts/D-DIN.otf");
+}
+@font-face {
+  font-family: "D-DIN-Bold";
+  src: url("../assets/fonts/D-DINCondensed-Bold.otf");
+}
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background-color: black;
+}
+.navbar-container {
+  width: 100%;
+  height: 79px;
+  background-color: black;
+  display: flex;
+  gap: 1150px;
+  justify-items: center;
+  z-index: 1;
+}
+
+.navbar-list-text {
+  color: rgba(240, 240, 250, 0.9);
+  cursor: pointer;
+  font-family: "D-DIN", Arial, Verdana, sans-serif;
+  font-feature-settings: normal;
+  font-kerning: auto;
+  font-optical-sizing: auto;
+  font-size: 13.008px;
+  font-size-adjust: none;
+  font-stretch: 100%;
+  font-style: normal;
+  font-variant-alternates: normal;
+  font-variant-caps: normal;
+  font-variant-east-asian: normal;
+  font-variant-emoji: normal;
+  font-variant-ligatures: normal;
+  font-variant-numeric: normal;
+  font-variant-position: normal;
+  font-variation-settings: normal;
+  font-weight: 700;
+  height: 12.2344px;
+  letter-spacing: 1.17072px;
+  line-height: 12.2275px;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+}
+.navbar-child-1 {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  margin-left: 50px;
+}
+.list-container {
+  display: flex;
+  gap: 25px;
+  margin-top: 5px;
+  align-items: center;
+}
+.navabar-child-2 {
+  display: flex;
+  align-items: center;
+}
+
+.accordian-container {
+  width: 241px;
+  height: 31px;
+  border-radius: 8px;
+  border: 1px solid whitesmoke;
+}
+.text-container {
+  display: flex;
+  align-items: center;
+  margin-left: 10px;
+  font-size: 10px;
+  gap: 80px;
+  margin-top: 10px;
+  color: white;
+}
+
+.main-container {
+  width: 100%;
+}
+.video-container-1 {
+  width: 100%;
+  height: 1800px;
+  background-color: black;
+}
+
+.video {
+  margin-top: 70px;
+  transform: scale(1.1);
+  text-align: center;
+  position: relative;
+}
+.video-text-container {
+  position: absolute;
+  top: 500px;
+  left: 500px;
+  width: 650px;
+  height: 295px;
+  border: left;
+}
+.video-text-heading {
+  width: 585px;
+  height: 152px;
+  color: rgb(240, 240, 250);
+  text-align: left;
+  font-family: "D-DIN-Bold";
+  font-feature-settings: normal;
+  font-kerning: auto;
+  font-optical-sizing: auto;
+  font-size: 80px;
+  font-size-adjust: none;
+  font-stretch: 100%;
+  font-style: normal;
+  font-variant-alternates: normal;
+  font-variant-caps: normal;
+  font-variant-east-asian: normal;
+  font-variant-emoji: normal;
+  font-variant-ligatures: normal;
+  font-variant-numeric: normal;
+  font-variant-position: normal;
+  font-variation-settings: normal;
+  font-weight: 400;
+}
+.video-text-sub-heading {
+  margin-top: 35px;
+  width: 650px;
+  height: 48px;
+  color: rgb(240, 240, 250);
+  text-align: left;
+  font-family: D-DIN;
+  font-feature-settings: normal;
+  font-kerning: auto;
+  font-optical-sizing: auto;
+  font-size: 16px;
+  font-size-adjust: none;
+  font-stretch: 100%;
+  font-style: normal;
+  font-variant-alternates: normal;
+  font-variant-caps: normal;
+  font-variant-east-asian: normal;
+  font-variant-emoji: normal;
+  font-variant-ligatures: normal;
+  font-variant-numeric: normal;
+  font-variant-position: normal;
+  font-variation-settings: normal;
+}
+.video-buttton {
+  margin-top: 15px;
+  width: 110px;
+  color: rgb(240, 240, 250);
+  cursor: pointer;
+  display: block;
+  font-family: "D-DIN";
+  font-feature-settings: normal;
+  font-kerning: auto;
+  font-optical-sizing: auto;
+  font-size: 12px;
+  font-size-adjust: none;
+  font-stretch: 100%;
+  font-style: normal;
+  font-variant-alternates: normal;
+  font-variant-caps: normal;
+  font-variant-east-asian: normal;
+  font-variant-emoji: normal;
+  font-variant-ligatures: normal;
+  font-variant-numeric: normal;
+  font-variant-position: normal;
+  font-variation-settings: normal;
+  font-weight: 400;
+  border: 1px solid beige;
+  border-radius: 8px;
+  padding: 15px 20px;
+
+  transition: ease-in 0.2s;
+}
+.video-buttton:hover {
+  background-color: white;
+  color: black;
+}
+.second-image {
+  position: relative;
+  box-shadow: 0px 0px 0px 1500px rgba(0, 0, 0, 0.8) inset;
+  -webkit-box-shadow: 0px 0px 0px 1500px rgba(0, 0, 0, 0.8) inset;
+  -moz-box-shadow: 0px 0px 0px 800px rgba(0, 0, 0, 0.8) inset;
+}
+
+.text-container-2 {
+  top: 240px;
+  left: 1350px;
+}
+
+.btn2 {
+  background-color: (0, 0, 0, 0.8);
+  text-align: center;
+}
+
+.video-2-text-container {
+  width: 1000px;
+  top: 200px;
+  left: 600px;
+}
+.video-3-text-container {
+  top: 50%;
+}
+.video-3-container {
+  height: 1511px;
+}
+
+.footer-container {
+  background-color: black;
+  width: 100%;
+  height: 51px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footer-links {
+  display: flex;
+}
+
+.footer-links ul {
+  color: white;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  list-style: none;
+  gap: 20px;
+  font-family: "D-DIN";
+  font-feature-settings: normal;
+  font-kerning: auto;
+  font-optical-sizing: auto;
+  font-size: 12px;
+  font-size-adjust: none;
+  font-stretch: 100%;
+  font-style: normal;
+  font-variant-alternates: normal;
+  font-variant-caps: normal;
+  font-variant-east-asian: normal;
+  font-variant-emoji: normal;
+  font-variant-ligatures: normal;
+  font-variant-numeric: normal;
+  font-variant-position: normal;
+  font-variation-settings: normal;
+  font-weight: 400;
+}
+.footer-text {
+    color: white;
+    font-family: 'D-DIN';
+  font-feature-settings: normal;
+  font-kerning: auto;
+  font-optical-sizing: auto;
+  font-size: 12px;
+  font-size-adjust: none;
+  font-stretch: 100%;
+  font-style: normal;
+  font-variant-alternates: normal;
+  font-variant-caps: normal;
+  font-variant-east-asian: normal;
+  font-variant-emoji: normal;
+  font-variant-ligatures: normal;
+  font-variant-numeric: normal;
+  font-variant-position: normal;
+  font-variation-settings: normal;
+  font-weight: 400;
+  margin-right: 80px;
+}
